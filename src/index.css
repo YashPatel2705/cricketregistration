@@ -1,0 +1,47 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #fdf6e3;
+  color: #1a2e44;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.teko { font-family: 'Teko', sans-serif; }
+
+input, select, textarea {
+  font-family: 'Inter', sans-serif;
+  outline: none;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: #e07b00 !important;
+  box-shadow: 0 0 0 3px rgba(224,123,0,0.12) !important;
+}
+
+input::placeholder { color: #a0b4c8; }
+
+/* Date input fix on mobile */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fadeUp .35s ease both; }
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+.spinner {
+  display: inline-block;
+  width: 18px; height: 18px;
+  border: 2.5px solid rgba(255,255,255,0.4);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin .7s linear infinite;
+  vertical-align: middle;
+}
